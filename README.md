@@ -26,6 +26,11 @@ Use magnet wire to connect the GND and 3V3 lines on the OLED as they will be cro
 
 <br>
 
+To install the program just copy over the lib folder and main.py to your picos micropython fs
+
+
+<br>
+
 ## Pin layout 
 - SDA>GP0
 - SCL>GP1
