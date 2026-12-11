@@ -21,12 +21,9 @@ AI USAGE DISCLOSURE: Google Gemini was used for the development of main.py and d
 <br>
 Use magnet wire to connect the GND and 3V3 lines on the OLED as they will be crossing. Measure the length of wire needed then scratch off the insulating coating on the edges using the utility knife. Extend your ground line to the buttons using more magnet wire.
 <br>
-##  Pin layout
-Display
+## Pin layout
 - SDA>GP0
 - SCL>GP1
-<br>
-Buttons
 - Left button>GP6 to GND
 - Right button>GP4 to GND
 ## Usage
