@@ -35,3 +35,5 @@ Enter the name of the password you want to add in the names list then add the pa
 pressing the left button cycles to the next password. pressing the right button enters the password
 <br>
 To add more passwords or modify the code hold the left button when plugging it in to put it in REPL mode
+<br>
+A quick and dirty snap fit case I made for it https://www.tinkercad.com/things/bVfZc2l8vYz-picotype-enclosure
